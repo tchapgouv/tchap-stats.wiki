@@ -1,6 +1,6 @@
 Welcome to the tchap-stats wiki!
 
-Work in Progress : pushing stats to s3 in csv, fetching them in scalingo machine, inserting them in scalingo DB
+# Work in Progress : pushing stats to s3 in csv, fetching them in scalingo machine, inserting them in scalingo DB
 
 Dans le bucket il y aura :
  - un fichier par jour, avec la date dans le nom de fichier
