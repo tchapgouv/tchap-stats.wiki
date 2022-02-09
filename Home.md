@@ -15,12 +15,14 @@ Champs pour subscriptions_aggregate :
  - types : integer, varchar (texte), timestamp postgres (donc date + heure en texte, genre YYYY-MM-DD hh:mm), varchar (texte)
 
 Test : Cette commande doit marcher sur la table créée :
+```
 CREATE OR REPLACE VIEW {{ external_stats_schema }}.subscriptions_aggregate AS
 SELECT COUNT(u.name) as subscriptions, regexp_replace(u.name, '^.+-():.*$', '\1') as domain, u.creation_ts as hour, u.instance
 FROM {{ internal_stats_schema }}.users_by_instance u
 GROUP BY domain, hour, instance
 ORDER BY hour ASC;
+```
 
-TODO : contraintes sur la table ?
-TODO : champs pour events_aggregate
-TODO : csv d'exemple avec seulement qq lignes, pour developper le script
+ - TODO : contraintes sur la table ?
+ - TODO : champs pour events_aggregate
+ - TODO : csv d'exemple avec seulement qq lignes, pour developper le script
