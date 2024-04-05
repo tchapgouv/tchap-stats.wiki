@@ -37,3 +37,5 @@ Construites à partir des vues de données brutes. Elles permettent d'aggréger 
 [retention_user_activity_12_months`](https://github.com/tchapgouv/tchap-stats/wiki/Activité-des-Utilisateurs-sur-12-Mois-(%60retention_user_activity_12_months%60))
 
 [user_visit_summary](https://github.com/tchapgouv/tchap-stats/wiki/Résumé-des-Visites-Utilisateurs-(%60user_visit_summary%60))
+
+[pg_stat_statements_info](https://github.com/tchapgouv/tchap-stats/wiki/Informations-sur-les-Statistiques-des-Déclarations-PostgreSQL-(%60pg_stat_statements_info%60))
