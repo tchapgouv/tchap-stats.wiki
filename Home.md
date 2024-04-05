@@ -19,3 +19,5 @@ Viennent des exports des base de données de Tchap
 Construites à partir des vues de données brutes. Elles permettent d'aggréger les données selon une ou deux dimensions ce qui accèlere le temps de traitement lors de la création des dashboard.
 
 [pushers_aggregate :](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-des-Pushers-(%60pushers_aggregate%60))
+
+[user_daily_visits_agg_120d](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-des-Visites-Quotidiennes-des-Utilisateurs-sur-120-Jours-(%60user_daily_visits_agg_120d)
