@@ -2,17 +2,25 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#e
 
 Example d'utilisation : https://stats.tchap.incubateur.net/dashboard/29-support-chiffrement
 
-Elle contient les données suivantes : 
-* Session ID (un ticket)
-* State
-* Segment
-* Created At
-* Updated At
+**Description :** Cette table stocke les segments des tickets de support générés via la plateforme de messagerie Crisp. Elle suit le cycle de vie et la catégorisation de chaque demande de support, y compris les moments de création et de dernière mise à jour.
 
-La clef primaire est Session ID - Segment
+**Clé Primaire :** session_id
 
+**Colonnes Principales :**
+
+session_id : L'identifiant unique d'une session de ticket de support.
+state : Représente l'état actuel du ticket.
+segment : La catégorie ou le segment auquel appartient le ticket.
+created_at : Horodatage de la création du segment du ticket.
+updated_at : Horodatage de la dernière mise à jour du segment du ticket.
+
+
+**Relations :** Cette table ne fait pas directement référence à d'autres tables par des clés étrangères.
+
+**Notes d'Utilisation :**
 Une ligne de cette table correspond à un segment d'un ticket.
-
 Pour travailler sur les stats liés aux tickets, il faut utiliser l'instruction  "nombre de valeurs distinctes de"
+Cette table est essentielle pour analyser les flux de tickets de support et la catégorisation des segments au fil du temps.
+Utilisez les champs created_at et updated_at pour suivre la durée et les mises à jour des segments de tickets.
 
 ![Capture d’écran 2023-12-08 à 15 24 36](https://github.com/tchapgouv/tchap-stats/assets/4077729/df6b623d-d33e-4afb-92a6-074e464e3473)
