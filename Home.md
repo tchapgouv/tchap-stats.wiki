@@ -13,3 +13,7 @@ Viennent des exports des base de données de Tchap
 [crisp_conversation_segments :](https://github.com/tchapgouv/tchap-stats/wiki/segments-des-tickets-de-support-crisp-(crisp_conversation_segments)) TODO
 
 [account_data_aggregate :](https://github.com/tchapgouv/tchap-stats/wiki/Données-Aggrégées-des-Comptes-(%60account_data_aggregate%60)) TODO
+
+
+## **Vues Matérialisées (materialized view)**
+Construites à partir des vues de données brutes. Elles permettent d'aggréger les données selon une ou deux dimensions ce qui accèlere le temps de traitement lors de la création des dashboard.
