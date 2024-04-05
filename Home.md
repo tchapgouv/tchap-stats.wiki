@@ -17,3 +17,5 @@ Viennent des exports des base de données de Tchap
 
 ## **Vues Matérialisées (materialized view)**
 Construites à partir des vues de données brutes. Elles permettent d'aggréger les données selon une ou deux dimensions ce qui accèlere le temps de traitement lors de la création des dashboard.
+
+[pushers_aggregate :](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-des-Pushers-(%60pushers_aggregate%60))
