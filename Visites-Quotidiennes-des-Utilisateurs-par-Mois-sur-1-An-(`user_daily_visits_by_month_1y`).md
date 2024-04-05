@@ -35,3 +35,8 @@ FROM
   "public"."user_daily_visits_by_month_1y"
 LIMIT
   1048575
+
+**Notes :**
+
+- L'analyse des données de cette table peut nécessiter des outils statistiques avancés ou des techniques d'analyse de données pour tirer pleinement parti des insights disponibles.
+- Il est recommandé de rafraîchir et de réviser régulièrement les données pour s'assurer que les analyses restent pertinentes et à jour.
