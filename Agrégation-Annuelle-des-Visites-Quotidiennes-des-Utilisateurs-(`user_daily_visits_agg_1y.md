@@ -1,5 +1,6 @@
 ### Agrégation Annuelle des Visites Quotidiennes des Utilisateurs (`user_daily_visits_agg_1y`)
 Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#eyJkYXRhc2V0X3F1ZXJ5Ijp7ImRhdGFiYXNlIjoyLCJxdWVyeSI6eyJzb3VyY2UtdGFibGUiOjIxfSwidHlwZSI6InF1ZXJ5In0sImRpc3BsYXkiOiJ0YWJsZSIsInZpc3VhbGl6YXRpb25fc2V0dGluZ3MiOnt9fQ==)
+
 **Description**: Cette vue matérialisée agrège les données sur les visites quotidiennes des utilisateurs par jour, sur une année complète. Elle segmente les visites en catégories telles que les visites web, mobiles, et autres, basées sur le `user_agent`, offrant une analyse longitudinale détaillée de l'engagement des utilisateurs.
 
 **Structure**:
