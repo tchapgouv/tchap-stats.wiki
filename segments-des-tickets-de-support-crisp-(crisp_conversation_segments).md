@@ -2,25 +2,32 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#e
 
 Example d'utilisation : https://stats.tchap.incubateur.net/dashboard/29-support-chiffrement
 
-**Description :** Cette table stocke les segments des tickets de support générés via la plateforme de messagerie Crisp. Elle suit le cycle de vie et la catégorisation de chaque demande de support, y compris les moments de création et de dernière mise à jour.
+### Segments de Conversation Crisp (`crisp_conversation_segments`)
 
-**Clé Primaire :** session_id
+**Description**: Cette table stocke les segments des tickets de support générés via la plateforme de messagerie Crisp. Elle suit le cycle de vie et la catégorisation de chaque demande de support, incluant les moments de création et de dernière mise à jour.
 
-**Colonnes Principales :**
+**Clé Primaire**: Combinée (`session_id`, `segment`) grâce à un index unique.
 
-session_id : L'identifiant unique d'une session de ticket de support.
-state : Représente l'état actuel du ticket.
-segment : La catégorie ou le segment auquel appartient le ticket.
-created_at : Horodatage de la création du segment du ticket.
-updated_at : Horodatage de la dernière mise à jour du segment du ticket.
+**Colonnes Principales**:
+- `session_id` (VARCHAR) : L'identifiant unique d'une session de ticket de support. Non nul.
+- `state` (VARCHAR) : Représente l'état actuel du ticket. Non nul.
+- `segment` (VARCHAR) : La catégorie ou le segment auquel appartient le ticket.
+- `created_at` (timestamp) : Horodatage de la création du segment du ticket. Non nul.
+- `updated_at` (timestamp) : Horodatage de la dernière mise à jour du segment du ticket. Non nul.
 
+**Indexes**:
+- `unique_crisp_conversation_segments_idx` sur (`session_id`, `segment`) pour garantir l'unicité.
+- `crisp_conversation_segments_idx` sur (`session_id`) pour accélérer les requêtes par session.
+- `crisp_conversation_segment_idx` sur (`segment`) pour faciliter les recherches par segment.
+- `crisp_conversation_state_idx` sur (`state`) pour optimiser les requêtes par état.
+- `crisp_created_at_idx` sur (`created_at`) pour améliorer les performances des requêtes basées sur la date de création.
 
-**Relations :** Cette table ne fait pas directement référence à d'autres tables par des clés étrangères.
+**Processus d'Insertion de Données**:
+Des données sont insérées dans `crisp_conversation_segments` à partir d'un fichier CSV. Si des données existent déjà pour un `session_id` et `segment` spécifiques, le champ `state` et `updated_at` sont mis à jour. Cela assure que les informations restent actuelles sans créer de doublons.
 
-**Notes d'Utilisation :**
-Une ligne de cette table correspond à un segment d'un ticket.
-Pour travailler sur les stats liés aux tickets, il faut utiliser l'instruction  "nombre de valeurs distinctes de"
-Cette table est essentielle pour analyser les flux de tickets de support et la catégorisation des segments au fil du temps.
-Utilisez les champs created_at et updated_at pour suivre la durée et les mises à jour des segments de tickets.
+**Notes d'Utilisation**:
+- Cette table est essentielle pour analyser les flux de tickets de support et la catégorisation des segments au fil du temps.
+- Les indexes ont été créés pour optimiser les performances des requêtes courantes, assurant ainsi une récupération rapide et efficace des données.
+
 
 ![Capture d’écran 2023-12-08 à 15 24 36](https://github.com/tchapgouv/tchap-stats/assets/4077729/df6b623d-d33e-4afb-92a6-074e464e3473)
