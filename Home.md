@@ -26,4 +26,6 @@ Construites à partir des vues de données brutes. Elles permettent d'aggréger 
 
 [user_daily_visits_agg_30d](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-des-Visites-Quotidiennes-des-Utilisateurs-sur-30-Jours-(%60user_daily_visits_agg_30d%60))
 
-[retention_12_months_binary_varchar](https://github.com/tchapgouv/tchap-stats/wiki/Retention-over-12-Months-(%60retention_12_months_binary_varchar%60))
+[retention_12_months_binary_varchar](https://github.com/tchapgouv/tchap-stats/wiki/Retention-over-12-Months-(%60retention_12_months_binary_varchar%60)) 
+
+[retention_3_months_by_month_binary_varchar](https://github.com/tchapgouv/tchap-stats/wiki/Rétention-Mensuelle-sur-3-Mois-(%60retention_3_months_by_month_binary_varchar%60))
