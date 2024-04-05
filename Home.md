@@ -1,2 +1,15 @@
-Welcome to the tchap-stats wiki!
+# Welcome to the tchap-stats wiki!
 
+## **Données Brutes**
+
+Viennent des exports des base de données de Tchap
+
+[user_daily_visits ](https://github.com/tchapgouv/tchap-stats/wiki/Visites-Quotidiennes-des-Utilisateurs-(%60user_daily_visits%60)): données globales de toutes les visites des utilisateurs avec leur type d'appareil. aggrégé par jour. 68 milliard de lignes
+
+[subscriptions_aggregate :](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-des-Abonnements-(%60subscriptions_aggregate%60)) données des nouvelles inscriptions
+
+[events_aggregate : ](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-des-Événements-(%60events_aggregate%60))données des événements matrix
+
+[crisp_conversation_segments :](https://github.com/tchapgouv/tchap-stats/wiki/segments-des-tickets-de-support-crisp-(crisp_conversation_segments)) TODO
+
+[account_data_aggregate :](https://github.com/tchapgouv/tchap-stats/wiki/Données-Aggrégées-des-Comptes-(%60account_data_aggregate%60)) TODO
