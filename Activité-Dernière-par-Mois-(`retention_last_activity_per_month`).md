@@ -11,7 +11,7 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question/n
 - `last_activity_month` (TIMESTAMP) : Horodatage de la dernière activité de l'utilisateur, tronqué au mois le plus proche. Cette colonne fournit une vue d'ensemble de l'engagement utilisateur au fil du temps, permettant d'identifier à quel moment les utilisateurs deviennent inactifs ou reprennent leur activité.
 
 **Utilisation** :
-- **Analyse de l'Engagement** : En examinant `last_activity_month`, les entreprises peuvent mesurer l'engagement des utilisateurs au fil du temps, identifiant les périodes de haute et basse activité.
+- **Analyse de l'Engagement** : Nous pouvons mesurer l'engagement des utilisateurs au fil du temps, identifiant les périodes de haute et basse activité.
 - **Identification des Utilisateurs Inactifs** : Cette table aide à identifier les utilisateurs qui n'ont pas été actifs récemment, ce qui est utile pour les campagnes de réengagement ou pour analyser les taux de désabonnement.
 - **Planification de Contenu et Fonctionnalités** : Comprendre quand les utilisateurs sont le plus actifs peut guider la planification des sorties de contenu, des mises à jour de fonctionnalités, ou des campagnes marketing.
 
