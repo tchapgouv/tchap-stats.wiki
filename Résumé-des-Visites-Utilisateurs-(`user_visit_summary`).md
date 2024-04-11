@@ -15,11 +15,6 @@ metabase [ici](https://stats.tchap.incubateur.net/question/notebook#eyJkYXRhc2V0
 - **Identification des Utilisateurs à Risque** : Les utilisateurs dont la `last_visit_month` est significativement éloignée de la date actuelle peuvent être considérés comme à risque de désengagement, ciblés pour des campagnes de réengagement.
 - **Segmentation des Utilisateurs** : Cette table permet de segmenter les utilisateurs en fonction de leur fidélité ou de leur activité au fil du temps, offrant une base pour des stratégies marketing personnalisées.
 
-**Notes :**
-
-- La précision des périodes de première et dernière visite est essentielle pour l'exactitude de l'analyse. Assurez-vous que ces données sont régulièrement mises à jour pour refléter les interactions les plus récentes des utilisateurs.
-- L'analyse des tendances au fil du temps peut nécessiter une combinaison de techniques statistiques et d'analyse de données pour interpréter efficacement les schémas d'engagement des utilisateurs.
-
 **Exemple de Requête** :
 La requête SQL suivante extrait un vaste ensemble de données pour une analyse approfondie :
 ```sql
