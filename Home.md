@@ -38,12 +38,9 @@ Construites à partir des vues de données brutes. Elles permettent d'aggréger 
 
 
 
-[pg_stat_statements_info](https://github.com/tchapgouv/tchap-stats/wiki/Informations-sur-les-Statistiques-des-Déclarations-PostgreSQL-(%60pg_stat_statements_info%60))
-
-[pg_stat_statements](https://github.com/tchapgouv/tchap-stats/wiki/Statistiques-des-Déclarations-PostgreSQL-(%60pg_stat_statements%60))
-
 
 ## **Deprecated**
+[user_visit_summary](https://github.com/tchapgouv/tchap-stats/wiki/Résumé-des-Visites-Utilisateurs-(%60user_visit_summary%60))
 
 daily_unique_user_count : (deprecated, too long to update) vue aggrégées par jour des utilisateurs actifs par leur type d'appareil
 
@@ -53,4 +50,4 @@ unique_user_daily_count_30d : //TODO
 
 user_monthly_visits : (deprecated, too long to update) use instead user_daily_visits_by_month_1y
 
-[user_visit_summary](https://github.com/tchapgouv/tchap-stats/wiki/Résumé-des-Visites-Utilisateurs-(%60user_visit_summary%60))
+
