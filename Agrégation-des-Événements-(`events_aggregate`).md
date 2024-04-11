@@ -19,7 +19,5 @@ Des données sont régulièrement insérées dans `events_aggregate` à partir d
 - Les champs du fichier CSV doivent être dans l'ordre suivant : `events`, `type`, `domain`, `hour`, `instance`. Tout changement dans l'ordre des champs nécessite une adaptation correspondante dans la commande d'importation.
 - La commande `INSERT INTO` est configurée pour ignorer les conflits, ce qui signifie que si un enregistrement tentant d'être inséré existe déjà dans la table principale, l'insertion de cet enregistrement spécifique est ignorée.
 
-**Notes d'Utilisation**:
-- Cette méthode d'insertion assure que la table reste à jour avec les données les plus récentes sans risque de duplication.
-- Il est important de veiller à ce que les données du fichier CSV soient correctement formatées et alignées avec les types de données attendus par la table pour éviter les erreurs d'importation.
+
 
