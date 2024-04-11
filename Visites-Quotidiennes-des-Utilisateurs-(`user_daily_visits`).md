@@ -20,14 +20,5 @@ Les données sur les visites quotidiennes des utilisateurs sont insérées à pa
 - L'ordre des champs dans le fichier CSV doit correspondre à : `user_id`, `device_id`, `visit_ts`, `user_agent`, `instance`, `domain`. Tout changement dans cet ordre nécessiterait une mise à jour de la commande d'importation.
 - La commande `INSERT INTO` est conçue pour ignorer les tentatives d'insertion d'entrées qui existent déjà dans la table `user_daily_visits`, évitant ainsi les duplications.
 
-**Notes d'Utilisation**:
-- Cette table joue un rôle clé dans l'analyse des comportements des utilisateurs et l'optimisation de l'expérience utilisateur en fonction des appareils et des instances.
-- Veillez à ce que les données importées soient précises et formatées correctement pour maintenir l'intégrité des données de la table.
 
-
-
-
-## Vues aggrégées
-
-### user_daily_visits_agg_XXX
 
