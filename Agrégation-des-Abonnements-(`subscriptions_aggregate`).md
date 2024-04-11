@@ -20,6 +20,4 @@ Les données sur les abonnements sont insérées à partir d'un fichier CSV. Afi
 - Les champs du fichier CSV doivent être organisés dans l'ordre suivant : `subscriptions`, `domain`, `hour`, `instance`. Des modifications de cet ordre nécessiteraient des ajustements correspondants dans la commande d'importation.
 - L'instruction `INSERT INTO` est configurée pour omettre l'insertion d'entrées qui causeraient un doublon dans la table `subscriptions_aggregate`, permettant ainsi de maintenir la table à jour sans introduire de duplicatas.
 
-**Notes d'Utilisation**:
-- Cette approche garantit l'intégrité des données agrégées sur les abonnements, en évitant les incohérences dues à la duplication.
-- Il est crucial de s'assurer que le fichier CSV est correctement formaté et que les données correspondent aux types attendus par la table pour éviter les erreurs d'importation.
+
