@@ -20,11 +20,6 @@ Metabase [ici](https://stats.tchap.incubateur.net/question/notebook#eyJkYXRhc2V0
 - **Segmentation des Utilisateurs** : Les données peuvent être utilisées pour segmenter les utilisateurs en fonction de leur activité, de leur appareil, ou de leur localisation, offrant des opportunités ciblées pour des initiatives marketing ou de développement de produits.
 - **Optimisation de l'Expérience Utilisateur** : Comprendre les dispositifs et plateformes les plus utilisés aide à prioriser les efforts de développement et d'optimisation pour améliorer l'expérience utilisateur sur les appareils les plus populaires.
 
-**Notes :**
-- L'analyse des données de cette table peut nécessiter des outils statistiques avancés ou des techniques d'analyse de données pour tirer pleinement parti des insights disponibles.
-- Il est recommandé de rafraîchir et de réviser régulièrement les données pour s'assurer que les analyses restent pertinentes et à jour.
-
-
 **Exemple de Requête** :
 La requête SQL suivante extrait un grand volume de données pour une analyse globale :
 ```sql
