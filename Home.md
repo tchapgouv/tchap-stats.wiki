@@ -20,8 +20,6 @@ Construites à partir des vues de données brutes. Elles permettent d'aggréger 
 
 [pushers_aggregate :](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-des-Pushers-(%60pushers_aggregate%60))
 
-[user_daily_visits_agg_120d](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-des-Visites-Quotidiennes-des-Utilisateurs-sur-120-Jours-(%60user_daily_visits_agg_120d))
-
 [user_daily_visits_agg_1y](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-Annuelle-des-Visites-Quotidiennes-des-Utilisateurs-(%60user_daily_visits_agg_1y))
 
 [user_daily_visits_agg_30d](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-des-Visites-Quotidiennes-des-Utilisateurs-sur-30-Jours-(%60user_daily_visits_agg_30d%60))
