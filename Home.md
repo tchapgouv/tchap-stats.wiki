@@ -10,7 +10,7 @@ Viennent des exports des base de données de Tchap
 
 [events_aggregate : ](https://github.com/tchapgouv/tchap-stats/wiki/Agrégation-des-Événements-(%60events_aggregate%60))données des événements matrix
 
-[crisp_conversation_segments :](https://github.com/tchapgouv/tchap-stats/wiki/segments-des-tickets-de-support-crisp-(crisp_conversation_segments)) TODO
+[crisp_conversation_segments :](https://github.com/tchapgouv/tchap-stats/wiki/segments-des-tickets-de-support-crisp-(crisp_conversation_segments)) tickets de support générés via la plateforme de messagerie Crisp
 
 [account_data_aggregate :](https://github.com/tchapgouv/tchap-stats/wiki/Données-Aggrégées-des-Comptes-(%60account_data_aggregate%60)) TODO
 
