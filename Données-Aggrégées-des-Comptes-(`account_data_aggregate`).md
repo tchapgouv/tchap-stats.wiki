@@ -21,6 +21,4 @@ Des données sont insérées ou mises à jour dans `account_data_aggregate` à p
 - Les champs du fichier CSV doivent suivre l'ordre : `user_id`, `account_data_type`, `content`, `instance`, `domain`. Si l'ordre des champs dans le fichier CSV change, la commande d'importation doit être ajustée en conséquence.
 - L'opération d'insertion prend en compte les conflits potentiels sur les clés (`user_id`, `account_data_type`) et met à jour le `content` avec les données les plus récentes sans modifier les autres champs.
 
-**Notes d'Utilisation**:
-- Cette table est cruciale pour la gestion des préférences et configurations des utilisateurs à travers différentes instances de l'application.
-- Assurez-vous que les données insérées respectent la structure attendue pour éviter les erreurs lors du processus d'importation.
+
