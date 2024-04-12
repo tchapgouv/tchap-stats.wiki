@@ -21,7 +21,5 @@ Les données sont importées dans `pushers_aggregate` à partir d'un fichier CSV
 - L'ordre des champs dans le fichier CSV doit correspondre à : `user_name`, `device_id`, `app_id`, `kind`, `is_enabled`, `instance`, `domain`. Des changements dans cet ordre nécessiteraient une adaptation de la commande d'importation.
 - La commande `INSERT INTO` est configurée pour exclure l'insertion d'entrées qui résulteraient en des doublons dans la table `pushers_aggregate`, garantissant ainsi l'intégrité des données sans introduire de redondances.
 
-**Notes d'Utilisation**:
-- Cette table offre une vue d'ensemble cruciale sur l'état et la distribution des mécanismes de notifications push, supportant des analyses sur l'engagement des utilisateurs et l'efficacité des différentes méthodes de notification.
-- Assurez-vous que le fichier CSV est correctement formaté et aligné avec les types de données attendus par la table pour éviter les erreurs lors de l'importation.
+
 
