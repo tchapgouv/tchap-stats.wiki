@@ -28,7 +28,6 @@ Construites à partir des vues de données brutes. Elles permettent d'aggréger 
 [retention_last_activity_per_month](https://github.com/tchapgouv/tchap-stats/wiki/Activité-Dernière-par-Mois-(%60retention_last_activity_per_month%60)) 
 
 
-
 ## **Experimentation** 
 
 [retention_3_months_by_month_binary_varchar](https://github.com/tchapgouv/tchap-stats/wiki/Rétention-Mensuelle-sur-3-Mois-(%60retention_3_months_by_month_binary_varchar%60))
