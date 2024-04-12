@@ -25,9 +25,6 @@ Example d'utilisation : https://stats.tchap.incubateur.net/dashboard/29-support-
 **Processus d'Insertion de Données**:
 Des données sont insérées dans `crisp_conversation_segments` à partir d'un fichier CSV. Si des données existent déjà pour un `session_id` et `segment` spécifiques, le champ `state` et `updated_at` sont mis à jour. Cela assure que les informations restent actuelles sans créer de doublons.
 
-**Notes d'Utilisation**:
-- Cette table est essentielle pour analyser les flux de tickets de support et la catégorisation des segments au fil du temps.
-- Les indexes ont été créés pour optimiser les performances des requêtes courantes, assurant ainsi une récupération rapide et efficace des données.
 
 
 ![Capture d’écran 2023-12-08 à 15 24 36](https://github.com/tchapgouv/tchap-stats/assets/4077729/df6b623d-d33e-4afb-92a6-074e464e3473)
