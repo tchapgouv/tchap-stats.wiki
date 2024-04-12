@@ -14,11 +14,6 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question/n
 - **Étude du Comportement des Cohortes** : Segmenter les utilisateurs en fonction de leur `user_id` et analyser leurs modèles de rétention peut révéler comment différentes cohortes réagissent aux changements de service, aux mises à jour ou à d'autres facteurs externes.
 - **Développement de Stratégies d'Engagement** : Les informations obtenues à partir de cette table peuvent informer des stratégies ciblées visant à améliorer la rétention des utilisateurs, à personnaliser l'expérience utilisateur et à renforcer l'engagement global en fonction des modèles observés.
 
-**Notes :**
-
-- Comprendre la définition spécifique et le calcul de chaque colonne retention_x est crucial pour une analyse précise. Une clarification du schéma de la base de données ou des ingénieurs de données peut être nécessaire pour interpréter correctement ces valeurs.
-- Étant donné le volume étendu de données récupérables par cette requête, envisagez des techniques d'optimisation de la performance et des outils de traitement de données appropriés pour gérer et analyser efficacement l'ensemble de données.
-
 **Exemple de Requête** :
 La requête SQL fournie récupère un ensemble de données complet pour une analyse approfondie :
 ```sql
