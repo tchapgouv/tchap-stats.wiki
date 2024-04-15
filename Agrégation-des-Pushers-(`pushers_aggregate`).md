@@ -1,5 +1,6 @@
 ### Agrégation des Pushers (`pushers_aggregate`)
 Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/reference/databases/2/tables/24)
+Exemple de dashboard : https://stats.tchap.incubateur.net/dashboard/22-dashboard-notifications?instance=agent_dinum
 
 **Description**: Cette table stocke des informations agrégées sur les configurations des pushers (mécanismes de notifications push) utilisés par les applications. Elle inclut des données sur les dispositifs des utilisateurs, les applications concernées, et l'état (activé/désactivé) des pushers, permettant une analyse détaillée de l'utilisation des notifications push à travers différentes instances et domaines.
 
