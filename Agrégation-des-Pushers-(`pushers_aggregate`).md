@@ -15,6 +15,8 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/reference/
 - `domain` (VARCHAR) : Domaine associé à l'instance de l'application.
 
 **Processus d'Insertion de Données**:
+Défini [ici](https://github.com/tchapgouv/tchap-stats/blob/main/scripts/insert_pushers_data.sql)
+
 Les données sont importées dans `pushers_aggregate` à partir d'un fichier CSV. Ce processus est conçu pour ignorer les entrées déjà présentes dans la base de données, assurant que seules les nouvelles configurations de pushers soient ajoutées.
 
 - Un tableau temporaire `pushers_aggregate_temp` est utilisé pour importer initialement les données depuis le fichier CSV.
