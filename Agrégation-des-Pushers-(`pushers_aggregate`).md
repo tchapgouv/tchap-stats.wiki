@@ -3,7 +3,7 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#e
 
 **Description**: Cette table stocke des informations agrégées sur les configurations des pushers (mécanismes de notifications push) utilisés par les applications. Elle inclut des données sur les dispositifs des utilisateurs, les applications concernées, et l'état (activé/désactivé) des pushers, permettant une analyse détaillée de l'utilisation des notifications push à travers différentes instances et domaines.
 
-**Clé Primaire**: La documentation ne spécifie pas directement une clé primaire. Pour une gestion efficace des données, une clé primaire composite pourrait être envisagée, incorporant `user_name`, `device_id`, et `app_id` pour garantir l'unicité des configurations des pushers.
+**Clé Primaire**: La documentation ne spécifie pas directement une clé primaire. 
 
 **Colonnes Principales**:
 - `user_name` (VARCHAR) : Nom de l'utilisateur associé au pusher.
