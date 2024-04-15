@@ -8,7 +8,7 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/reference/
 **Colonnes Principales**:
 - `user_name` (VARCHAR) : identifiant anonymisé de l'utilisateur associé au pusher.
 - `device_id` (VARCHAR) : Identifiant anonymisé de l'appareil sur lequel le pusher est enregistré.
-- `app_id` (VARCHAR) : Identifiant de l'application utilisant le pusher (android, ios, voip, email)
+- `app_id` (VARCHAR) : Identifiant de l'application utilisant le pusher (android, ios, email)
 - `kind` (VARCHAR) : Type du pusher (email ou http).
 - `is_enabled` (BOOLEAN) : Indique si le pusher est activé ou non.
 - `instance` (VARCHAR) : Instance de l'application concernée par le pusher.
