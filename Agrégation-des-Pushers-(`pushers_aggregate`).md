@@ -6,10 +6,10 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/reference/
 **Clé Primaire**: La documentation ne spécifie pas directement une clé primaire. 
 
 **Colonnes Principales**:
-- `user_name` (VARCHAR) : Nom de l'utilisateur associé au pusher.
-- `device_id` (VARCHAR) : Identifiant du dispositif sur lequel le pusher est enregistré.
-- `app_id` (VARCHAR) : Identifiant de l'application utilisant le pusher.
-- `kind` (VARCHAR) : Type du pusher (par exemple, email, SMS, notification d'application).
+- `user_name` (VARCHAR) : identifiant anonymisé de l'utilisateur associé au pusher.
+- `device_id` (VARCHAR) : Identifiant anonymisé de l'appareil sur lequel le pusher est enregistré.
+- `app_id` (VARCHAR) : Identifiant de l'application utilisant le pusher (android, ios, voip, email)
+- `kind` (VARCHAR) : Type du pusher (email ou http).
 - `is_enabled` (BOOLEAN) : Indique si le pusher est activé ou non.
 - `instance` (VARCHAR) : Instance de l'application concernée par le pusher.
 - `domain` (VARCHAR) : Domaine associé à l'instance de l'application.
