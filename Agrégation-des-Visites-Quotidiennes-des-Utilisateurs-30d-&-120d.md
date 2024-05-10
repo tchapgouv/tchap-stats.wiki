@@ -18,8 +18,7 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#e
 - Création d'indexes sur `user_id`, `day`, `instance`, et `domain` pour optimiser les requêtes filtrant par ces champs.
 - Indexation des `visits_count`, `web_visits_count`, `mobile_visits_count`, et `other_visits_count` pour améliorer les performances des analyses de volume de visites.
 
-**Rafraîchissement de la Vue**:
-- Un rafraîchissement régulier de la vue matérialisée avec `REFRESH MATERIALIZED VIEW user_daily_visits_agg_30d;` est nécessaire pour inclure les données de visite les plus actuelles et maintenir l'exactitude des analyses à court terme.
+
 
 **Usage Analytique**:
 - Cette vue offre des insights précieux sur les tendances de l'engagement des utilisateurs sur une base mensuelle, permettant d'identifier rapidement les changements dans les habitudes d'utilisation ou l'efficacité des campagnes marketing.
@@ -44,8 +43,7 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#e
 - Indexes sur `user_id`, `day`, `instance`, et `domain` pour optimiser les requêtes basées sur ces champs.
 - Indexes sur `visits_count`, `web_visits_count`, `mobile_visits_count`, et `other_visits_count` pour améliorer les performances des requêtes analysant les volumes de visites.
 
-**Processus de Rafraîchissement**:
-- La vue matérialisée doit être rafraîchie régulièrement pour garantir que les données restent actuelles. La commande `REFRESH MATERIALIZED VIEW user_daily_visits_agg_120d;` est utilisée pour mettre à jour les données de la vue en fonction des visites les plus récentes.
+
 
 **Utilisation**:
 - Cette vue matérialisée est cruciale pour l'analyse de l'engagement des utilisateurs, offrant des insights sur les préférences de navigation et l'utilisation de l'application à travers différents appareils et navigateurs.
