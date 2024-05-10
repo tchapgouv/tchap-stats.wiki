@@ -20,9 +20,7 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#e
 
 
 
-**Usage Analytique**:
-- Cette vue offre des insights précieux sur les tendances de l'engagement des utilisateurs sur une base mensuelle, permettant d'identifier rapidement les changements dans les habitudes d'utilisation ou l'efficacité des campagnes marketing.
-- Les données servent également à ajuster les stratégies de contenu et de fonctionnalités pour mieux répondre aux préférences et besoins des utilisateurs.
+
 ---
 ### Agrégation des Visites Quotidiennes des Utilisateurs sur 120 Jours (`user_daily_visits_agg_120d`)
 Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#eyJkYXRhc2V0X3F1ZXJ5Ijp7ImRhdGFiYXNlIjoyLCJxdWVyeSI6eyJzb3VyY2UtdGFibGUiOjE5fSwidHlwZSI6InF1ZXJ5In0sImRpc3BsYXkiOiJ0YWJsZSIsInZpc3VhbGl6YXRpb25fc2V0dGluZ3MiOnt9fQ==) 
@@ -45,8 +43,6 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#e
 
 
 
-**Utilisation**:
-- Cette vue matérialisée est cruciale pour l'analyse de l'engagement des utilisateurs, offrant des insights sur les préférences de navigation et l'utilisation de l'application à travers différents appareils et navigateurs.
-- Les données agrégées aident à identifier les tendances de l'engagement utilisateur sur une période étendue, facilitant la prise de décision stratégique pour l'amélioration de l'application.
+
 
 
