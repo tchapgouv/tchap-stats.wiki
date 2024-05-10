@@ -3,8 +3,6 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#e
 
 **Description**: Cette table enregistre les visites quotidiennes des utilisateurs par appareil, fournissant des informations détaillées sur l'interaction des utilisateurs avec l'application. Elle est essentielle pour comprendre les modèles d'utilisation, la répartition des visites par appareil, et l'activité globale des utilisateurs sur différentes instances et domaines.
 
-**Clé Primaire**: La documentation ne précise pas explicitement la clé primaire. Habituellement, pour ce type de données, une combinaison de `user_id`, `device_id`, et `visit_ts` pourrait servir de clé primaire composite pour assurer l'unicité des entrées.
-
 **Colonnes Principales**:
 - `user_id` (VARCHAR) : Identifiant unique de l'utilisateur visitant l'application.
 - `device_id` (VARCHAR) : Identifiant unique de l'appareil utilisé pour la visite.
@@ -13,12 +11,7 @@ Accessible ici dans metabase [ici](https://stats.tchap.incubateur.net/question#e
 - `instance` (VARCHAR) : Instance de l'application visitée.
 - `domain` (VARCHAR) : Domaine associé à l'instance visitée.
 
-**Processus d'Insertion de Données**:
-Les données sur les visites quotidiennes des utilisateurs sont insérées à partir d'un fichier CSV. Pour éviter la duplication des données déjà présentes, le processus d'insertion ignore les entrées qui entraîneraient un conflit, assurant ainsi que seules les nouvelles visites sont enregistrées.
 
-- Un tableau temporaire `user_daily_visits_temp` est créé pour l'importation initiale des données du fichier CSV.
-- L'ordre des champs dans le fichier CSV doit correspondre à : `user_id`, `device_id`, `visit_ts`, `user_agent`, `instance`, `domain`. Tout changement dans cet ordre nécessiterait une mise à jour de la commande d'importation.
-- La commande `INSERT INTO` est conçue pour ignorer les tentatives d'insertion d'entrées qui existent déjà dans la table `user_daily_visits`, évitant ainsi les duplications.
 
 
 
